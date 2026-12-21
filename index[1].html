@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A student-friendly guide to nuclear power plants, their components, working, applications, safety and future.">
+<title>Nuclear Power Plant | Group Project</title>
+<style>
+:root{--bg:#08090b;--panel:#141519;--panel2:#1d1114;--red:#ff493e;--yellow:#ffc21b;--text:#f4f4f2;--muted:#b9b9bd;--line:#303136}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:var(--yellow);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:rgba(8,9,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:.08em;font-size:14px}.brand span{color:var(--red)}
+nav{display:flex;gap:17px;flex-wrap:wrap}nav a{font-size:12px;color:#dedee0}
+.hero{min-height:78vh;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 40%,rgba(255,73,62,.18),transparent 38%),linear-gradient(120deg,#08090b 40%,#190e11)}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(255,194,27,.25);border-radius:50%;right:8%;top:16%;box-shadow:0 0 0 35px rgba(255,194,27,.025),0 0 0 75px rgba(255,194,27,.02)}
+.wrap{max-width:1120px;margin:auto;padding:70px 22px;position:relative;z-index:1}
+.eyebrow{color:var(--yellow);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,88px);line-height:.98;letter-spacing:-.055em;margin:18px 0 22px;max-width:850px}
+h1 span{color:var(--red)}h2{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 18px}
+h3{margin:0 0 8px;font-size:19px}.lead{font-size:19px;color:#d1d1d3;max-width:690px}
+.btn{display:inline-block;background:var(--red);color:white;padding:12px 19px;font-weight:700;border-radius:3px;margin:12px 8px 0 0}.btn.alt{background:transparent;border:1px solid var(--yellow);color:var(--yellow)}
+section{scroll-margin-top:75px}.section-head{max-width:720px;margin-bottom:30px}.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.number{color:var(--red);font-weight:900;font-size:12px;letter-spacing:.12em;margin-bottom:9px}
+.callout{background:var(--panel2);border-left:3px solid var(--yellow);padding:18px 22px;border-radius:4px;color:#e7e1df;margin:24px 0}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:#111216;border:1px solid var(--line);padding:19px;border-radius:7px}
+.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--yellow);font-weight:900;font-size:13px;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ul{padding-left:20px;color:var(--muted)}li{margin:7px 0}
+.tag{display:inline-block;color:var(--yellow);border:1px solid #67521a;padding:4px 9px;border-radius:99px;font-size:11px;margin:4px 5px 0 0}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:8px;overflow:hidden}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-size:14px}th{color:var(--yellow);background:#1b1710}td{color:var(--muted)}
+footer{border-top:1px solid var(--line);background:#0d0e11}
+.small{font-size:12px;color:#8f9096}
+@media(max-width:800px){.grid,.steps{grid-template-columns:repeat(2,1fr)}nav{gap:10px}.nav{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.grid,.steps,.two{grid-template-columns:1fr}.wrap{padding:54px 19px}.hero{min-height:70vh}nav{max-height:72px;overflow:auto;flex-wrap:nowrap;width:100%;padding-bottom:5px}nav a{white-space:nowrap}.brand{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">NUCLEAR <span>ENERGY</span> / GROUP PROJECT</div>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#principle">Principle</a><a href="#components">Components</a><a href="#working">Working</a><a href="#proscons">Pros & Cons</a><a href="#india">India</a><a href="#future">Future</a><a href="#credits">Credits</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">A student research project</div>
+  <h1>NUCLEAR<br><span>POWER PLANT</span></h1>
+  <p class="lead">Discover how energy released inside atoms can be converted into electricity — and explore the technology, applications, challenges and future of nuclear power.</p>
+  <p class="muted">A group assignment by Aayog, Ashmit, Archit, Ayush, Chaitanya, Kalpak and Krishna.</p>
+  <a class="btn" href="#about">Explore the project</a><a class="btn alt" href="#components">View components</a>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">01 / Introduction</div><h2>What is nuclear energy?</h2>
+  <p>Nuclear energy is energy stored in the nucleus of an atom. In a nuclear power plant, a controlled process called <strong>nuclear fission</strong> releases heat. That heat is used to produce steam, which drives a turbine connected to an electrical generator.</p></div>
+  <div class="grid">
+    <article class="card"><div class="number">THE SCIENCE</div><h3>Nuclear fission</h3><p>A heavy atomic nucleus, such as uranium-235, splits into smaller nuclei after absorbing a neutron. The process releases energy and additional neutrons.</p></article>
+    <article class="card"><div class="number">THE PURPOSE</div><h3>Electricity generation</h3><p>The heat from fission is used in a power-generation cycle to turn a turbine and produce electricity.</p></article>
+    <article class="card"><div class="number">THE BIG PICTURE</div><h3>Part of the energy mix</h3><p>Nuclear power can provide steady electricity and can complement renewable sources as countries plan their energy systems.</p></article>
+  </div>
+  <div class="callout"><strong>Quick history:</strong> Nuclear fission was identified in 1938 through the work of Otto Hahn and Fritz Strassmann, with its physical interpretation developed by Lise Meitner and Otto Frisch.</div>
+</div></section>
+
+<section id="principle"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">02 / Principle</div><h2>How does the principle work?</h2>
+  <p>A nuclear power plant generally uses the heat released by controlled nuclear fission. The plant's systems transfer that heat to water or another working fluid, producing steam or driving a power-conversion cycle.</p></div>
+  <div class="two">
+    <div class="card"><h3>Energy conversion</h3><p class="muted">Nuclear energy → Thermal energy → Mechanical energy → Electrical energy</p></div>
+    <div class="card"><h3>Controlled reaction</h3><p class="muted">Reactor systems regulate the fission process and remove heat. Safety systems are designed to maintain cooling and protect people and the environment.</p></div>
+  </div>
+</div></section>
+
+<section id="components"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">03 / Main systems</div><h2>Major components</h2><p>These are the key components introduced in the group presentation. Their exact arrangement varies by reactor design.</p></div>
+  <div class="grid">
+    <article class="card"><div class="number">01</div><h3>Nuclear reactor</h3><p>The part of the plant where the controlled fission process releases heat.</p></article>
+    <article class="card"><div class="number">02</div><h3>Fuel rods</h3><p>Contain nuclear fuel, commonly uranium-based fuel, in a form suitable for use in a reactor.</p></article>
+    <article class="card"><div class="number">03</div><h3>Moderator</h3><p>In reactors that use one, it slows neutrons to help sustain the fission chain reaction. Water, heavy water and graphite are examples.</p></article>
+    <article class="card"><div class="number">04</div><h3>Control rods</h3><p>Absorb neutrons to regulate the fission chain reaction and help shut it down when required.</p></article>
+    <article class="card"><div class="number">05</div><h3>Coolant</h3><p>Transfers heat away from the reactor core to another part of the plant or to a power-conversion system.</p></article>
+    <article class="card"><div class="number">06</div><h3>Steam generator</h3><p>In some reactor designs, transfers heat from the primary coolant to a separate water circuit to make steam.</p></article>
+    <article class="card"><div class="number">07</div><h3>Steam turbine</h3><p>Steam expands through the turbine and makes its blades and shaft rotate.</p></article>
+    <article class="card"><div class="number">08</div><h3>Generator</h3><p>Converts the turbine's mechanical rotation into electrical energy.</p></article>
+    <article class="card"><div class="number">09</div><h3>Condenser</h3><p>Cools exhaust steam from the turbine so it becomes water and can be reused in the cycle.</p></article>
+    <article class="card"><div class="number">10</div><h3>Cooling system</h3><p>Removes waste heat from the plant. Some facilities use cooling towers, while others use different cooling arrangements.</p></article>
+  </div>
+</div></section>
+
+<section id="working"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">04 / Electricity generation</div><h2>How a nuclear power plant works</h2><p>The following simplified sequence explains how heat from the reactor becomes electricity.</p></div>
+  <div class="steps">
+    <div class="step"><h3>Fission releases heat</h3><p class="muted">Energy is released in the reactor core through controlled nuclear fission.</p></div>
+    <div class="step"><h3>Heat is transferred</h3><p class="muted">A coolant carries heat away from the reactor.</p></div>
+    <div class="step"><h3>Steam is produced</h3><p class="muted">In many designs, heat turns water into steam in a steam generator or reactor vessel.</p></div>
+    <div class="step"><h3>Turbine rotates</h3><p class="muted">The steam expands through a turbine, causing it to spin.</p></div>
+    <div class="step"><h3>Electricity is generated</h3><p class="muted">The turbine drives a generator, which produces electrical power.</p></div>
+    <div class="step"><h3>Steam is condensed</h3><p class="muted">The steam is cooled back into water and reused. The cooling system removes excess heat.</p></div>
+  </div>
+  <div class="callout"><strong>Remember:</strong> The cooling towers often seen at some nuclear stations release water vapour from the cooling process. They are not the reactor itself, and not every nuclear plant uses cooling towers.</div>
+</div></section>
+
+<section id="proscons"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">05 / Balanced view</div><h2>Advantages & challenges</h2><p>Nuclear power has important benefits, but it also requires careful planning, strong regulation and long-term management.</p></div>
+  <div class="two">
+    <article class="card"><h3 style="color:var(--yellow)">Advantages</h3><ul><li>High energy output from a relatively small amount of fuel.</li><li>Low greenhouse-gas emissions during operation.</li><li>Can provide reliable electricity regardless of weather conditions.</li><li>Can support energy security and complement renewable energy.</li></ul></article>
+    <article class="card"><h3 style="color:var(--red)">Challenges</h3><ul><li>Radioactive waste requires secure handling and long-term management.</li><li>Nuclear plants have high construction and financing costs.</li><li>Safety requires strict regulation, trained staff and robust systems.</li><li>Fuel supply, decommissioning and public acceptance need consideration.</li></ul></article>
+  </div>
+</div></section>
+
+<section id="applications"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">06 / Beyond electricity</div><h2>Applications of nuclear technology</h2><p>Nuclear science has uses in several fields beyond generating electricity.</p></div>
+  <div class="grid">
+    <article class="card"><h3>Healthcare</h3><p>Radioisotopes are used in medical imaging, diagnosis and some cancer treatments.</p></article>
+    <article class="card"><h3>Agriculture</h3><p>Radiation technologies can support food irradiation, pest control and crop research.</p></article>
+    <article class="card"><h3>Industry</h3><p>Nuclear techniques help inspect materials, measure thickness and support quality control.</p></article>
+    <article class="card"><h3>Scientific research</h3><p>Research reactors and related facilities support research, training and the production of useful isotopes.</p></article>
+    <article class="card"><h3>Marine propulsion</h3><p>Nuclear reactors power some military submarines and certain specialized vessels.</p></article>
+  </div>
+</div></section>
+
+<section id="india"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">07 / Indian context</div><h2>Nuclear power in India</h2><p>India's nuclear power programme is coordinated through national institutions and includes operating stations in several parts of the country.</p></div>
+  <div class="grid">
+    <article class="card"><h3>NPCIL</h3><p>Nuclear Power Corporation of India Limited operates India's commercial nuclear power stations.</p></article>
+    <article class="card"><h3>Department of Atomic Energy</h3><p>The Department of Atomic Energy supports India's nuclear science, research and energy programme.</p></article>
+    <article class="card"><h3>Examples of stations</h3><p>Tarapur, Rawatbhata, Kakrapar, Narora, Kaiga, Madras (Kalpakkam) and Kudankulam are among India's nuclear power station locations.</p></article>
+  </div>
+  <p class="small">For current reactor status, capacity and project updates, use the official NPCIL and Department of Atomic Energy websites listed in References.</p>
+</div></section>
+
+<section id="safety"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">08 / Environment & safety</div><h2>Safety and waste management</h2><p>Nuclear facilities are designed and operated under layers of safety requirements. Safety includes preventing incidents, maintaining cooling, monitoring radiation and preparing for emergencies.</p></div>
+  <div class="two">
+    <article class="card"><h3>Radiation protection</h3><p class="muted">Facilities use shielding, monitoring, controlled access, operating procedures and regulatory oversight to protect workers, the public and the environment.</p></article>
+    <article class="card"><h3>Radioactive waste</h3><p class="muted">Waste is classified and managed according to its properties. Safe management can include treatment, conditioning, storage and disposal in suitable facilities.</p></article>
+  </div>
+  <div class="callout">Nuclear safety is not based on a single component. It depends on design, maintenance, trained people, regulation and a strong safety culture.</div>
+</div></section>
+
+<section id="future"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">09 / Future scope</div><h2>What's next for nuclear energy?</h2><p>Researchers and engineers are exploring technologies intended to improve safety, efficiency, flexibility and sustainability.</p></div>
+  <div class="grid">
+    <article class="card"><h3>Small Modular Reactors</h3><p>SMRs are smaller reactor concepts designed for factory-based manufacturing and modular deployment. Their economics and deployment prospects are still being assessed.</p></article>
+    <article class="card"><h3>Advanced reactor designs</h3><p>Different concepts explore alternative coolants, fuels and operating approaches.</p></article>
+    <article class="card"><h3>Nuclear fusion research</h3><p>Fusion research aims to reproduce the process that powers the Sun. It remains a research and development field, not a widely deployed source of commercial electricity.</p></article>
+  </div>
+</div></section>
+
+
+
+<section id="credits"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">11 / Project information</div><h2>References & credits</h2><p>This website expands on the group's Nuclear Power Plant presentation. Use the sources below for further reading and verification.</p></div>
+  <div class="grid">
+    <article class="card"><div class="number">01 / RESEARCH CREDIT</div><h3>Aayog</h3><p>Research on the principle of a nuclear power plant.</p><p style="margin-top:10px;color:var(--yellow)">PPT and website credits.</p></article>
+    <article class="card"><div class="number">02 / RESEARCH CREDIT</div><h3>Archit</h3><p>Conclusion and future scope.</p></article>
+    <article class="card"><div class="number">03 / RESEARCH CREDIT</div><h3>Ashmit</h3><p>Research on the working of a nuclear power plant.</p></article>
+    <article class="card"><div class="number">04 / RESEARCH CREDIT</div><h3>Ayush</h3><p>Research on the advantages of nuclear power.</p></article>
+    <article class="card"><div class="number">05 / RESEARCH CREDIT</div><h3>Chaitanya</h3><p>Research on the disadvantages of nuclear power.</p></article>
+    <article class="card"><div class="number">06 / RESEARCH CREDIT</div><h3>Kalpak</h3><p>Research on the components of a nuclear power plant.</p></article>
+    <article class="card"><div class="number">07 / RESEARCH CREDIT</div><h3>Krishna</h3><p>Research on the applications of nuclear technology.</p></article>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Further reading & research sources</h3>
+    <ul>
+      <li><a href="https://www.iaea.org/" target="_blank" rel="noopener">International Atomic Energy Agency (IAEA)</a> — nuclear science, safety and energy information.</li>
+      <li><a href="https://www.npcil.nic.in/" target="_blank" rel="noopener">Nuclear Power Corporation of India Limited (NPCIL)</a> — India's nuclear power stations and programme.</li>
+      <li><a href="https://dae.gov.in/" target="_blank" rel="noopener">Department of Atomic Energy, Government of India</a> — India's atomic energy programme.</li>
+      <li><a href="https://www.iaea.org/topics/small-modular-reactors" target="_blank" rel="noopener">IAEA: Small Modular Reactors</a> — background on SMR development.</li>
+    </ul>
+    <p class="small">Text is written as a student-friendly overview. For exact current figures, plant status and technical specifications, consult the official sources directly. Add credits for any photographs or diagrams you insert.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap" style="padding-top:28px;padding-bottom:28px">
+  <div class="brand">NUCLEAR <span>POWER PLANT</span></div>
+  <p class="small">Educational group project · Made to share knowledge</p>
+  <a href="#home" class="small">Back to top ↑</a>
+</div></footer>
+</body>
+</html>
